@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Storyboard Shotgrid Skill Input",
+  "type": "object",
+  "required": [
+    "locale",
+    "story_source",
+    "character_assets",
+    "episode_duration_seconds"
+  ],
+  "properties": {
+    "locale": {
+      "type": "string",
+      "enum": ["th", "en"],
+      "default": "th"
+    },
+    "workflow_level": {
+      "type": "string",
+      "enum": ["simple", "guided", "pro"],
+      "default": "guided"
+    },
+    "story_source": {
+      "type": "object",
+      "description": "Input from the previous drama-writing skill, or a compact brief if the user only has text.",
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "enum": ["drama_skill_json", "plain_text_script", "episode_brief"],
+          "default": "drama_skill_json"
+        },
+        "source_json": {
+          "type": ["object", "null"],
+          "description": "Preferred: output JSON from the previous drama skill."
+        },
+        "source_text": {
+          "type": ["string", "null"],
+          "description": "Readable script or episode brief."
+        },
+        "episode_number": {
+          "type": "integer",
+          "minimum": 1,
+          "default": 1
+        },
+        "episode_title": {
+          "type": "string"
+        },
+        "must_preserve_story_beats": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": []
+        }
+      },
+      "required": ["source_type"]
+    },
+    "episode_duration_seconds": {
+      "type": "integer",
+      "const": 60,
+      "default": 60
+    },
+    "grid_layout": {
+      "type": "string",
+      "const": "3x3",
+      "default": "3x3"
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "const": "9:16",
+      "default": "9:16"
+    },
+    "character_assets": {
+      "type": "array",
+      "description": "Character reference package. These images should be attached in downstream image generation for each relevant shot.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["character_id", "name", "reference_images"],
+        "properties": {
+          "character_id": { "type": "string" },
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "reference_images": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["ref_label"],
+              "properties": {
+                "ref_label": { "type": "string" },
+                "ref_source": { "type": "string", "description": "Attachment handle, file path, asset ID, or URL pointer." },
+                "view_type": { "type": "string", "enum": ["portrait", "half_body", "full_body", "expression", "outfit"], "default": "portrait" }
+              }
+            }
+          },
+          "identity_lock": {
+            "type": "object",
+            "properties": {
+              "keep_face_consistent": { "type": "boolean", "default": true },
+              "keep_hair_consistent": { "type": "boolean", "default": true },
+              "keep_outfit_consistent": { "type": "boolean", "default": true },
+              "allow_episode_specific_outfit_change": { "type": "boolean", "default": false }
+            },
+            "default": {}
+          }
+        }
+      }
+    },
+    "visual_style": {
+      "type": "object",
+      "properties": {
+        "style_preset": {
+          "type": "string",
+          "enum": ["premium_vertical_cinema", "luxury_melodrama", "romantic_drama", "workplace_thriller", "family_melodrama", "custom"],
+          "default": "premium_vertical_cinema"
+        },
+        "custom_style": { "type": "string" },
+        "cinematic_quality_target": { "type": "string", "enum": ["high", "premium", "ultra_premium"], "default": "premium" },
+        "color_mood": { "type": "string" },
+        "camera_feel": { "type": "string", "default": "cinematic, polished, believable, emotionally charged" }
+      },
+      "default": {}
+    },
+    "shot_planning": {
+      "type": "object",
+      "properties": {
+        "shots_per_minute": { "type": "integer", "const": 9, "default": 9 },
+        "target_shot_mix": {
+          "type": "array",
+          "items": { "type": "string", "enum": ["establishing", "wide", "medium", "close_up", "extreme_close_up", "over_the_shoulder", "insert", "reaction"] },
+          "default": ["close_up", "medium", "reaction", "insert"]
+        },
+        "narrative_goal": {
+          "type": "string",
+          "enum": ["balanced", "emotion_first", "plot_first", "reveal_first"],
+          "default": "balanced"
+        },
+        "minimum_visual_variety": { "type": "boolean", "default": true }
+      },
+      "default": {}
+    },
+    "continuity_controls": {
+      "type": "object",
+      "properties": {
+        "preserve_character_positions": { "type": "boolean", "default": true },
+        "preserve_props_continuity": { "type": "boolean", "default": true },
+        "preserve_lighting_logic": { "type": "boolean", "default": true },
+        "preserve_emotional_progression": { "type": "boolean", "default": true },
+        "carry_forward_from_previous_episode": { "type": "boolean", "default": false },
+        "previous_episode_visual_notes": { "type": "array", "items": { "type": "string" }, "default": [] }
+      },
+      "default": {}
+    },
+    "age_control": {
+      "type": "object",
+      "properties": {
+        "target_age_group": {
+          "type": "string",
+          "enum": ["preschool", "kids", "tweens", "teens", "young_adults", "adults", "family_all"],
+          "default": "teens"
+        },
+        "target_rating": { "type": "string", "default": "AUTO" }
+      },
+      "default": {}
+    },
+    "output_options": {
+      "type": "object",
+      "properties": {
+        "include_plain_text_storyboard": { "type": "boolean", "default": true },
+        "include_json_handoff": { "type": "boolean", "default": true },
+        "include_image_generation_prompts": { "type": "boolean", "default": true },
+        "include_3x3_contact_sheet_instruction": { "type": "boolean", "default": true },
+        "include_negative_prompts": { "type": "boolean", "default": true }
+      },
+      "default": {}
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "locale": "th",
+  "workflow_level": "guided",
+  "story_context": {
+    "story_title": "ลายเซ็นบนซองเอกสาร",
+    "genre": ["workplace_drama", "reveal"],
+    "setting": "modern corporate office",
+    "visual_tone": "premium tense office melodrama"
+  },
+  "characters": [
+    {
+      "character_id": "khaohom",
+      "name": "ข้าวหอม",
+      "role": "เลขาฝึกงาน / ผู้ตรวจสอบลับ",
+      "age_range": "mid 20s",
+      "personality": "สุภาพ นิ่ง ฉลาด แต่มีความเด็ดขาดซ่อนอยู่",
+      "background": "ปลอมตัวเป็นเด็กฝึกงานเพื่อสืบเรื่องเอกสารปลอม",
+      "story_function": "heroine with hidden authority",
+      "wardrobe_notes": "smart office blouse and tailored skirt or trousers",
+      "hair_notes": "neat professional hair"
+    },
+    {
+      "character_id": "jenjira",
+      "name": "เจนจิรา",
+      "role": "หัวหน้าแผนก / ตัวกดดัน",
+      "age_range": "late 30s to early 40s",
+      "personality": "มั่นใจ ควบคุมคนเก่ง และกดดันผู้อื่นอย่างมีชั้นเชิง",
+      "background": "หัวหน้าที่ต้องการปิดเรื่องผิดปกติในแผนก",
+      "story_function": "elegant office antagonist",
+      "wardrobe_notes": "sharp structured executive suit",
+      "hair_notes": "sleek confident hairstyle"
+    }
+  ],
+  "deliverables": {
+    "generate_primary_portrait_prompt": true,
+    "generate_full_body_prompt": true,
+    "generate_expression_sheet_prompt": true,
+    "generate_outfit_sheet_prompt": true,
+    "expression_count": 9
+  },
+  "rendering_profile": {
+    "style_preset": "workplace_drama",
+    "primary_reference_aspect_ratio": "9:16",
+    "sheet_aspect_ratio": "1:1",
+    "target_realism": "realistic"
+  }
+}

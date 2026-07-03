@@ -1,0 +1,22 @@
+{
+  "name": "shot_start_frame_render_planner",
+  "display_name": "Shot Start Frame Render Planner",
+  "display_name_th": "วางแผนสร้างภาพตั้งต้นแต่ละช็อต",
+  "version": "1.0.0",
+  "description": "Converts storyboard shot prompts into high-quality image-generation requests for 9 vertical cinematic start frames, using character reference images where supported.",
+  "description_th": "แปลง storyboard shot prompts ให้เป็นชุดคำสั่งสร้างภาพตั้งต้นแนวตั้ง 9 ภาพแบบ cinematic โดยใช้ภาพ character reference เป็นตัวล็อกหน้าตาเมื่อระบบปลายทางรองรับ",
+  "entry_prompt": "prompts/system.prompt.md",
+  "input_schema": "schemas/input.schema.json",
+  "ui_schema": "schemas/ui.schema.json",
+  "output_schema": "schemas/output.schema.json",
+  "help_files": ["help/help.th.md", "help/help.en.md"],
+  "examples": ["examples/example.input.th.json", "examples/example.output.sample.json"],
+  "capabilities": {
+    "bilingual_ui": true,
+    "fixed_shot_count": 9,
+    "vertical_start_frames": true,
+    "character_reference_driven": true,
+    "repair_queue": true,
+    "json_handoff": true
+  }
+}

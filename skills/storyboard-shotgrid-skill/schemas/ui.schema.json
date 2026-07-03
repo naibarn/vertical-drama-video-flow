@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "ui:languageSupport": ["th", "en"],
+  "ui:order": [
+    "locale",
+    "workflow_level",
+    "story_source",
+    "character_assets",
+    "visual_style",
+    "shot_planning",
+    "continuity_controls",
+    "age_control",
+    "output_options"
+  ],
+  "sections": [
+    {
+      "key": "quick_start",
+      "title": { "th": "เริ่มต้นอย่างง่าย", "en": "Quick Start" },
+      "description": { "th": "ให้บทตอนนี้และภาพ character reference ระบบจะคิดช็อตและ prompt ให้เอง", "en": "Provide the episode script and character reference images. The skill will infer the cinematic shot plan and prompts." },
+      "fields": ["locale", "workflow_level", "story_source"]
+    },
+    {
+      "key": "characters",
+      "title": { "th": "ภาพตัวละครอ้างอิง", "en": "Character Reference Images" },
+      "description": { "th": "แนบภาพตัวละครจริงให้ครบแต่ละคน เพื่อให้ prompt ของแต่ละ shot ใช้ภาพอ้างอิงแทนการบรรยายหน้า", "en": "Attach real character images for each actor so every shot prompt can reference those images instead of relying only on description." },
+      "fields": ["character_assets"]
+    },
+    {
+      "key": "look_feel",
+      "title": { "th": "สไตล์ภาพและจังหวะช็อต", "en": "Visual Style & Shot Rhythm" },
+      "fields": ["visual_style", "shot_planning"]
+    },
+    {
+      "key": "continuity",
+      "title": { "th": "ความต่อเนื่องของภาพ", "en": "Continuity Controls" },
+      "fields": ["continuity_controls"]
+    },
+    {
+      "key": "safety",
+      "title": { "th": "กลุ่มอายุผู้ชม", "en": "Audience Age Control" },
+      "fields": ["age_control"]
+    },
+    {
+      "key": "deliverables",
+      "title": { "th": "รูปแบบผลลัพธ์", "en": "Deliverables" },
+      "fields": ["output_options"]
+    }
+  ],
+  "field_help": {
+    "story_source": {
+      "th": "ถ้ามี output JSON จาก skill เขียนบท ให้ใส่ใน source_json จะดีที่สุด ถ้าไม่มี ใช้ source_text ได้",
+      "en": "If you have the JSON output from the writing skill, place it in source_json for best results. Otherwise source_text is acceptable."
+    },
+    "character_assets": {
+      "th": "อย่างน้อยควรมี portrait 1 ภาพต่อคน และถ้ามี full body หรือ outfit จะช่วยให้ continuity ดีขึ้น",
+      "en": "Ideally provide at least one portrait image per character. Full-body or outfit references further improve continuity."
+    },
+    "shot_planning": {
+      "th": "ระบบจะสร้าง 9 ช็อตหลักเพื่อใช้ทำภาพตั้งต้น 3x3 สำหรับวิดีโอ 60 วินาที",
+      "en": "The skill will generate 9 key shots intended to become a 3x3 contact sheet for a 60-second episode."
+    }
+  }
+}

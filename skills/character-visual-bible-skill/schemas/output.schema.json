@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Character Visual Bible Skill Output",
+  "type": "object",
+  "required": [
+    "visual_bible_summary",
+    "characters",
+    "plain_text_summary",
+    "storyboard_attachment_manifest"
+  ],
+  "properties": {
+    "visual_bible_summary": {
+      "type": "object",
+      "properties": {
+        "story_title": { "type": "string" },
+        "overall_style": { "type": "string" },
+        "consistency_strategy": { "type": "string" }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "character_id",
+          "name",
+          "visual_identity_summary",
+          "primary_portrait_prompt",
+          "attachment_package"
+        ],
+        "properties": {
+          "character_id": { "type": "string" },
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "visual_identity_summary": { "type": "string" },
+          "identity_anchors": { "type": "array", "items": { "type": "string" } },
+          "signature_wardrobe": { "type": "string" },
+          "hair_makeup_notes": { "type": "string" },
+          "performance_energy": { "type": "string" },
+          "primary_portrait_prompt": { "type": "string" },
+          "full_body_prompt": { "type": "string" },
+          "expression_sheet_prompt": { "type": "string" },
+          "outfit_sheet_prompt": { "type": "string" },
+          "turnaround_prompt": { "type": "string" },
+          "negative_prompt": { "type": "string" },
+          "attachment_package": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "asset_type": { "type": "string" },
+                "purpose": { "type": "string" },
+                "recommended_filename": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "plain_text_summary": {
+      "type": "string"
+    },
+    "storyboard_attachment_manifest": {
+      "type": "object",
+      "properties": {
+        "handoff_type": { "type": "string", "const": "character_reference_package" },
+        "characters": { "type": "array" },
+        "usage_note": { "type": "string" }
+      }
+    }
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "render_plan_summary": {
+    "episode_title": "ลายเซ็นบนซองเอกสาร",
+    "shot_count": 9,
+    "target_aspect_ratio": "9:16",
+    "image_size": "1024x1536",
+    "reference_strategy": "attach character refs for image generation"
+  },
+  "start_frame_requests": [
+    {
+      "shot_number": 1,
+      "shot_title": "Start frame 1",
+      "timecode": "00:00-00:06",
+      "prompt": "Create a premium cinematic vertical 9:16 start frame for shot 1. Use attached character references. Premium cinematic vertical frame showing beat 1: hook in a tense corporate office. Ultra-polished Thai vertical drama, emotionally readable, consistent wardrobe and props.",
+      "negative_prompt": "no identity drift, no extra fingers, no cartoon style, no flat lighting, no duplicate faces",
+      "reference_assets": [
+        {
+          "character_id": "khaohom",
+          "asset_id": "khaohom_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/khaohom_portrait.png"
+        },
+        {
+          "character_id": "jenjira",
+          "asset_id": "jenjira_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/jenjira_portrait.png"
+        }
+      ],
+      "render_parameters": {
+        "provider_mode": "openai_image_api",
+        "model": "gpt-image-2",
+        "size": "1024x1536",
+        "quality": "high",
+        "n": 1
+      },
+      "continuity_notes": [
+        "keep office layout consistent",
+        "preserve prop placement"
+      ],
+      "qc_checklist": [
+        "face matches reference",
+        "vertical cinematic composition",
+        "emotion readable",
+        "no hand artifacts"
+      ],
+      "repair_prompt_template": "Repair shot 1 only: keep composition, fix identity drift, hands, prop placement, and lighting.",
+      "expected_output_asset_id": "shot_01_start_frame"
+    },
+    {
+      "shot_number": 2,
+      "shot_title": "Start frame 2",
+      "timecode": "00:06-00:13",
+      "prompt": "Create a premium cinematic vertical 9:16 start frame for shot 2. Use attached character references. Premium cinematic vertical frame showing beat 2: public accusation in a tense corporate office. Ultra-polished Thai vertical drama, emotionally readable, consistent wardrobe and props.",
+      "negative_prompt": "no identity drift, no extra fingers, no cartoon style, no flat lighting, no duplicate faces",
+      "reference_assets": [
+        {
+          "character_id": "khaohom",
+          "asset_id": "khaohom_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/khaohom_portrait.png"
+        },
+        {
+          "character_id": "jenjira",
+          "asset_id": "jenjira_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/jenjira_portrait.png"
+        }
+      ],
+      "render_parameters": {
+        "provider_mode": "openai_image_api",
+        "model": "gpt-image-2",
+        "size": "1024x1536",
+        "quality": "high",
+        "n": 1
+      },
+      "continuity_notes": [
+        "keep office layout consistent",
+        "preserve prop placement"
+      ],
+      "qc_checklist": [
+        "face matches reference",
+        "vertical cinematic composition",
+        "emotion readable",
+        "no hand artifacts"
+      ],
+      "repair_prompt_template": "Repair shot 2 only: keep composition, fix identity drift, hands, prop placement, and lighting.",
+      "expected_output_asset_id": "shot_02_start_frame"
+    },
+    {
+      "shot_number": 3,
+      "shot_title": "Start frame 3",
+      "timecode": "00:13-00:20",
+      "prompt": "Create a premium cinematic vertical 9:16 start frame for shot 3. Use attached character references. Premium cinematic vertical frame showing beat 3: reaction in a tense corporate office. Ultra-polished Thai vertical drama, emotionally readable, consistent wardrobe and props.",
+      "negative_prompt": "no identity drift, no extra fingers, no cartoon style, no flat lighting, no duplicate faces",
+      "reference_assets": [
+        {
+          "character_id": "khaohom",
+          "asset_id": "khaohom_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/khaohom_portrait.png"
+        },
+        {
+          "character_id": "jenjira",
+          "asset_id": "jenjira_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/jenjira_portrait.png"
+        }
+      ],
+      "render_parameters": {
+        "provider_mode": "openai_image_api",
+        "model": "gpt-image-2",
+        "size": "1024x1536",
+        "quality": "high",
+        "n": 1
+      },
+      "continuity_notes": [
+        "keep office layout consistent",
+        "preserve prop placement"
+      ],
+      "qc_checklist": [
+        "face matches reference",
+        "vertical cinematic composition",
+        "emotion readable",
+        "no hand artifacts"
+      ],
+      "repair_prompt_template": "Repair shot 3 only: keep composition, fix identity drift, hands, prop placement, and lighting.",
+      "expected_output_asset_id": "shot_03_start_frame"
+    },
+    {
+      "shot_number": 4,
+      "shot_title": "Start frame 4",
+      "timecode": "00:20-00:26",
+      "prompt": "Create a premium cinematic vertical 9:16 start frame for shot 4. Use attached character references. Premium cinematic vertical frame showing beat 4: clue insert in a tense corporate office. Ultra-polished Thai vertical drama, emotionally readable, consistent wardrobe and props.",
+      "negative_prompt": "no identity drift, no extra fingers, no cartoon style, no flat lighting, no duplicate faces",
+      "reference_assets": [
+        {
+          "character_id": "khaohom",
+          "asset_id": "khaohom_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/khaohom_portrait.png"
+        }
+      ],
+      "render_parameters": {
+        "provider_mode": "openai_image_api",
+        "model": "gpt-image-2",
+        "size": "1024x1536",
+        "quality": "high",
+        "n": 1
+      },
+      "continuity_notes": [
+        "keep office layout consistent",
+        "preserve prop placement"
+      ],
+      "qc_checklist": [
+        "face matches reference",
+        "vertical cinematic composition",
+        "emotion readable",
+        "no hand artifacts"
+      ],
+      "repair_prompt_template": "Repair shot 4 only: keep composition, fix identity drift, hands, prop placement, and lighting.",
+      "expected_output_asset_id": "shot_04_start_frame"
+    },
+    {
+      "shot_number": 5,
+      "shot_title": "Start frame 5",
+      "timecode": "00:26-00:34",
+      "prompt": "Create a premium cinematic vertical 9:16 start frame for shot 5. Use attached character references. Premium cinematic vertical frame showing beat 5: power shift in a tense corporate office. Ultra-polished Thai vertical drama, emotionally readable, consistent wardrobe and props.",
+      "negative_prompt": "no identity drift, no extra fingers, no cartoon style, no flat lighting, no duplicate faces",
+      "reference_assets": [
+        {
+          "character_id": "khaohom",
+          "asset_id": "khaohom_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/khaohom_portrait.png"
+        },
+        {
+          "character_id": "jenjira",
+          "asset_id": "jenjira_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/jenjira_portrait.png"
+        }
+      ],
+      "render_parameters": {
+        "provider_mode": "openai_image_api",
+        "model": "gpt-image-2",
+        "size": "1024x1536",
+        "quality": "high",
+        "n": 1
+      },
+      "continuity_notes": [
+        "keep office layout consistent",
+        "preserve prop placement"
+      ],
+      "qc_checklist": [
+        "face matches reference",
+        "vertical cinematic composition",
+        "emotion readable",
+        "no hand artifacts"
+      ],
+      "repair_prompt_template": "Repair shot 5 only: keep composition, fix identity drift, hands, prop placement, and lighting.",
+      "expected_output_asset_id": "shot_05_start_frame"
+    },
+    {
+      "shot_number": 6,
+      "shot_title": "Start frame 6",
+      "timecode": "00:34-00:41",
+      "prompt": "Create a premium cinematic vertical 9:16 start frame for shot 6. Use attached character references. Premium cinematic vertical frame showing beat 6: document reveal in a tense corporate office. Ultra-polished Thai vertical drama, emotionally readable, consistent wardrobe and props.",
+      "negative_prompt": "no identity drift, no extra fingers, no cartoon style, no flat lighting, no duplicate faces",
+      "reference_assets": [
+        {
+          "character_id": "khaohom",
+          "asset_id": "khaohom_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/khaohom_portrait.png"
+        },
+        {
+          "character_id": "jenjira",
+          "asset_id": "jenjira_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/jenjira_portrait.png"
+        }
+      ],
+      "render_parameters": {
+        "provider_mode": "openai_image_api",
+        "model": "gpt-image-2",
+        "size": "1024x1536",
+        "quality": "high",
+        "n": 1
+      },
+      "continuity_notes": [
+        "keep office layout consistent",
+        "preserve prop placement"
+      ],
+      "qc_checklist": [
+        "face matches reference",
+        "vertical cinematic composition",
+        "emotion readable",
+        "no hand artifacts"
+      ],
+      "repair_prompt_template": "Repair shot 6 only: keep composition, fix identity drift, hands, prop placement, and lighting.",
+      "expected_output_asset_id": "shot_06_start_frame"
+    },
+    {
+      "shot_number": 7,
+      "shot_title": "Start frame 7",
+      "timecode": "00:41-00:47",
+      "prompt": "Create a premium cinematic vertical 9:16 start frame for shot 7. Use attached character references. Premium cinematic vertical frame showing beat 7: identity hint in a tense corporate office. Ultra-polished Thai vertical drama, emotionally readable, consistent wardrobe and props.",
+      "negative_prompt": "no identity drift, no extra fingers, no cartoon style, no flat lighting, no duplicate faces",
+      "reference_assets": [
+        {
+          "character_id": "khaohom",
+          "asset_id": "khaohom_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/khaohom_portrait.png"
+        },
+        {
+          "character_id": "jenjira",
+          "asset_id": "jenjira_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/jenjira_portrait.png"
+        }
+      ],
+      "render_parameters": {
+        "provider_mode": "openai_image_api",
+        "model": "gpt-image-2",
+        "size": "1024x1536",
+        "quality": "high",
+        "n": 1
+      },
+      "continuity_notes": [
+        "keep office layout consistent",
+        "preserve prop placement"
+      ],
+      "qc_checklist": [
+        "face matches reference",
+        "vertical cinematic composition",
+        "emotion readable",
+        "no hand artifacts"
+      ],
+      "repair_prompt_template": "Repair shot 7 only: keep composition, fix identity drift, hands, prop placement, and lighting.",
+      "expected_output_asset_id": "shot_07_start_frame"
+    },
+    {
+      "shot_number": 8,
+      "shot_title": "Start frame 8",
+      "timecode": "00:47-00:54",
+      "prompt": "Create a premium cinematic vertical 9:16 start frame for shot 8. Use attached character references. Premium cinematic vertical frame showing beat 8: callback payoff in a tense corporate office. Ultra-polished Thai vertical drama, emotionally readable, consistent wardrobe and props.",
+      "negative_prompt": "no identity drift, no extra fingers, no cartoon style, no flat lighting, no duplicate faces",
+      "reference_assets": [
+        {
+          "character_id": "khaohom",
+          "asset_id": "khaohom_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/khaohom_portrait.png"
+        },
+        {
+          "character_id": "jenjira",
+          "asset_id": "jenjira_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/jenjira_portrait.png"
+        }
+      ],
+      "render_parameters": {
+        "provider_mode": "openai_image_api",
+        "model": "gpt-image-2",
+        "size": "1024x1536",
+        "quality": "high",
+        "n": 1
+      },
+      "continuity_notes": [
+        "keep office layout consistent",
+        "preserve prop placement"
+      ],
+      "qc_checklist": [
+        "face matches reference",
+        "vertical cinematic composition",
+        "emotion readable",
+        "no hand artifacts"
+      ],
+      "repair_prompt_template": "Repair shot 8 only: keep composition, fix identity drift, hands, prop placement, and lighting.",
+      "expected_output_asset_id": "shot_08_start_frame"
+    },
+    {
+      "shot_number": 9,
+      "shot_title": "Start frame 9",
+      "timecode": "00:54-00:60",
+      "prompt": "Create a premium cinematic vertical 9:16 start frame for shot 9. Use attached character references. Premium cinematic vertical frame showing beat 9: cliffhanger in a tense corporate office. Ultra-polished Thai vertical drama, emotionally readable, consistent wardrobe and props.",
+      "negative_prompt": "no identity drift, no extra fingers, no cartoon style, no flat lighting, no duplicate faces",
+      "reference_assets": [
+        {
+          "character_id": "khaohom",
+          "asset_id": "khaohom_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/khaohom_portrait.png"
+        },
+        {
+          "character_id": "jenjira",
+          "asset_id": "jenjira_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/jenjira_portrait.png"
+        }
+      ],
+      "render_parameters": {
+        "provider_mode": "openai_image_api",
+        "model": "gpt-image-2",
+        "size": "1024x1536",
+        "quality": "high",
+        "n": 1
+      },
+      "continuity_notes": [
+        "keep office layout consistent",
+        "preserve prop placement"
+      ],
+      "qc_checklist": [
+        "face matches reference",
+        "vertical cinematic composition",
+        "emotion readable",
+        "no hand artifacts"
+      ],
+      "repair_prompt_template": "Repair shot 9 only: keep composition, fix identity drift, hands, prop placement, and lighting.",
+      "expected_output_asset_id": "shot_09_start_frame"
+    }
+  ],
+  "plain_text_render_plan": "สร้างภาพตั้งต้นทั้งหมด 9 ภาพ แนวตั้ง cinematic โดยยึดภาพ character reference เป็นหลัก และตรวจใบหน้า/พร็อพก่อนส่งต่อวิดีโอ",
+  "downstream_video_input_manifest": {
+    "handoff_type": "start_frame_manifest",
+    "episode_duration_seconds": 60,
+    "shots": [
+      {
+        "shot_number": 1,
+        "timecode": "00:00-00:06"
+      },
+      {
+        "shot_number": 2,
+        "timecode": "00:06-00:13"
+      },
+      {
+        "shot_number": 3,
+        "timecode": "00:13-00:20"
+      },
+      {
+        "shot_number": 4,
+        "timecode": "00:20-00:26"
+      },
+      {
+        "shot_number": 5,
+        "timecode": "00:26-00:34"
+      },
+      {
+        "shot_number": 6,
+        "timecode": "00:34-00:41"
+      },
+      {
+        "shot_number": 7,
+        "timecode": "00:41-00:47"
+      },
+      {
+        "shot_number": 8,
+        "timecode": "00:47-00:54"
+      },
+      {
+        "shot_number": 9,
+        "timecode": "00:54-00:60"
+      }
+    ],
+    "rendered_frame_slots": [
+      {
+        "shot_number": 1,
+        "asset_id": "shot_01_start_frame",
+        "local_path": "renders/shot_01.png",
+        "contains_human_face": true,
+        "approved": false
+      },
+      {
+        "shot_number": 2,
+        "asset_id": "shot_02_start_frame",
+        "local_path": "renders/shot_02.png",
+        "contains_human_face": true,
+        "approved": false
+      },
+      {
+        "shot_number": 3,
+        "asset_id": "shot_03_start_frame",
+        "local_path": "renders/shot_03.png",
+        "contains_human_face": true,
+        "approved": false
+      },
+      {
+        "shot_number": 4,
+        "asset_id": "shot_04_start_frame",
+        "local_path": "renders/shot_04.png",
+        "contains_human_face": true,
+        "approved": false
+      },
+      {
+        "shot_number": 5,
+        "asset_id": "shot_05_start_frame",
+        "local_path": "renders/shot_05.png",
+        "contains_human_face": true,
+        "approved": false
+      },
+      {
+        "shot_number": 6,
+        "asset_id": "shot_06_start_frame",
+        "local_path": "renders/shot_06.png",
+        "contains_human_face": true,
+        "approved": false
+      },
+      {
+        "shot_number": 7,
+        "asset_id": "shot_07_start_frame",
+        "local_path": "renders/shot_07.png",
+        "contains_human_face": true,
+        "approved": false
+      },
+      {
+        "shot_number": 8,
+        "asset_id": "shot_08_start_frame",
+        "local_path": "renders/shot_08.png",
+        "contains_human_face": true,
+        "approved": false
+      },
+      {
+        "shot_number": 9,
+        "asset_id": "shot_09_start_frame",
+        "local_path": "renders/shot_09.png",
+        "contains_human_face": true,
+        "approved": false
+      }
+    ],
+    "notes_for_video_skill": [
+      "Attach final approved start frames to the video skill.",
+      "If using OpenAI Sora, human-face start frames may require prompt-only fallback."
+    ]
+  },
+  "quality_control": {
+    "must_check_before_video": [
+      "all 9 images are vertical",
+      "character faces are consistent",
+      "props match storyboard",
+      "lighting progression is coherent"
+    ],
+    "common_failure_repairs": [
+      "identity drift",
+      "wrong prop",
+      "flat lighting",
+      "extra fingers",
+      "unwanted background characters"
+    ]
+  }
+}

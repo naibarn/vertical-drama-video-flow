@@ -1,0 +1,26 @@
+{
+  "name": "character_visual_bible_builder",
+  "display_name": "Character Visual Bible Builder",
+  "display_name_th": "สร้างภาพอ้างอิงตัวละคร",
+  "version": "1.0.0",
+  "description": "Creates character-generation prompts and a structured visual bible so character images can be generated first and then attached to storyboard generation.",
+  "description_th": "สร้าง prompt และ visual bible สำหรับสร้างภาพตัวละครก่อน เพื่อใช้เป็นภาพแนบตอนสร้าง storyboard ต่อไป",
+  "entry_prompt": "prompts/system.prompt.md",
+  "input_schema": "schemas/input.schema.json",
+  "ui_schema": "schemas/ui.schema.json",
+  "output_schema": "schemas/output.schema.json",
+  "help_files": [
+    "help/help.th.md",
+    "help/help.en.md"
+  ],
+  "examples": [
+    "examples/example.input.th.json",
+    "examples/example.output.sample.json"
+  ],
+  "capabilities": {
+    "plain_text_output": true,
+    "json_handoff": true,
+    "bilingual_ui": true,
+    "character_consistency_focused": true
+  }
+}

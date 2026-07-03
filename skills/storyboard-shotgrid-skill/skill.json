@@ -1,0 +1,29 @@
+{
+  "name": "storyboard_shotgrid_generator",
+  "display_name": "Storyboard Shotgrid Generator",
+  "display_name_th": "สร้างสตอรี่บอร์ดช็อตกริด",
+  "version": "1.0.0",
+  "description": "Converts a 60-second drama episode into a cinematic 3x3 vertical storyboard shot plan with 9 image prompts, using character reference images as the primary identity lock.",
+  "description_th": "แปลงบทละคร 60 วินาทีให้เป็นสตอรี่บอร์ดช็อตกริด 3x3 แนวตั้งจำนวน 9 ช็อต พร้อม prompt ภาพแต่ละช็อต โดยยึดภาพ character reference เป็นหลักเพื่อลดความเพี้ยนของใบหน้า",
+  "entry_prompt": "prompts/system.prompt.md",
+  "input_schema": "schemas/input.schema.json",
+  "ui_schema": "schemas/ui.schema.json",
+  "output_schema": "schemas/output.schema.json",
+  "help_files": [
+    "help/help.th.md",
+    "help/help.en.md"
+  ],
+  "examples": [
+    "examples/example.input.th.json",
+    "examples/example.output.sample.json"
+  ],
+  "capabilities": {
+    "plain_text_output": true,
+    "json_handoff": true,
+    "bilingual_ui": true,
+    "character_reference_driven": true,
+    "fixed_duration_60_seconds": true,
+    "fixed_grid_3x3": true,
+    "shots_per_batch": 9
+  }
+}

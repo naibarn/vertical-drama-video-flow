@@ -1,0 +1,51 @@
+{
+  "locale": "th",
+  "workflow_level": "guided",
+  "storyboard_handoff_json": {
+    "schema_version": "1.0.0",
+    "handoff_type": "storyboard_shot_prompts",
+    "grid_layout": "3x3",
+    "shots": [
+      {
+        "shot_number": 1,
+        "timecode": "00:00-00:08",
+        "image_prompt": "เลขาฝึกงานถูกหัวหน้าแผนกกล่าวหากลางออฟฟิศแบบ cinematic vertical close-up",
+        "characters": ["khaohom", "jenjira"],
+        "required_character_refs": ["khaohom_portrait", "jenjira_portrait"]
+      }
+    ]
+  },
+  "character_reference_manifest": [
+    {
+      "character_id": "khaohom",
+      "name": "ข้าวหอม",
+      "assets": [
+        {
+          "asset_id": "khaohom_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/khaohom_portrait.png",
+          "contains_human_face": true
+        }
+      ]
+    },
+    {
+      "character_id": "jenjira",
+      "name": "เจนจิรา",
+      "assets": [
+        {
+          "asset_id": "jenjira_portrait",
+          "asset_type": "portrait",
+          "local_path": "assets/jenjira_portrait.png",
+          "contains_human_face": true
+        }
+      ]
+    }
+  ],
+  "render_target": {
+    "provider_mode": "openai_image_api",
+    "model": "gpt-image-2",
+    "size": "1024x1536",
+    "quality": "high",
+    "reference_image_policy": "attach_character_refs"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "story_title": "ลายเซ็นบนซองเอกสาร",
+  "duration_seconds": 60,
+  "story_brief": "เลขาฝึกงานถูกใส่ร้ายว่าปลอมลายเซ็นผู้บริหาร แต่จริง ๆ เธอเป็นผู้ตรวจสอบจากบริษัทแม่",
+  "characters": [
+    { "character_id": "khaohom", "name": "ข้าวหอม", "role": "เลขาฝึกงาน / ผู้ตรวจสอบลับ" },
+    { "character_id": "jenjira", "name": "เจนจิรา", "role": "หัวหน้าแผนก / ผู้กดดัน" }
+  ],
+  "episode_count": 1,
+  "age_control": { "target_age_group": "teens" }
+}

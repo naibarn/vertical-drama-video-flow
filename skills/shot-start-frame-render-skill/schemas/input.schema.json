@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shot Start Frame Render Planner Input",
+  "type": "object",
+  "required": ["locale", "storyboard_handoff_json", "character_reference_manifest"],
+  "properties": {
+    "locale": { "type": "string", "enum": ["th", "en"], "default": "th" },
+    "workflow_level": { "type": "string", "enum": ["simple", "guided", "pro"], "default": "guided" },
+    "storyboard_handoff_json": {
+      "type": "object",
+      "description": "Output.storyboard_handoff_json from Storyboard Shotgrid Generator."
+    },
+    "character_reference_manifest": {
+      "type": "array",
+      "description": "Generated character reference images from Character Visual Bible workflow.",
+      "items": {
+        "type": "object",
+        "required": ["character_id", "name", "assets"],
+        "properties": {
+          "character_id": { "type": "string" },
+          "name": { "type": "string" },
+          "assets": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["asset_id", "asset_type"],
+              "properties": {
+                "asset_id": { "type": "string" },
+                "asset_type": { "type": "string", "enum": ["portrait", "full_body", "expression_sheet", "outfit_sheet", "turnaround", "other"] },
+                "file_id": { "type": "string" },
+                "image_url": { "type": "string" },
+                "local_path": { "type": "string" },
+                "contains_human_face": { "type": "boolean", "default": true },
+                "notes": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "render_target": {
+      "type": "object",
+      "properties": {
+        "provider_mode": {
+          "type": "string",
+          "enum": ["openai_image_api", "responses_image_tool", "external_image_provider", "prompt_only"],
+          "default": "openai_image_api"
+        },
+        "model": { "type": "string", "default": "gpt-image-2" },
+        "size": { "type": "string", "default": "1024x1536" },
+        "quality": { "type": "string", "enum": ["low", "medium", "high", "auto"], "default": "high" },
+        "reference_image_policy": {
+          "type": "string",
+          "enum": ["attach_character_refs", "prompt_describe_only", "hybrid"],
+          "default": "attach_character_refs"
+        }
+      },
+      "default": {}
+    },
+    "cinematic_controls": {
+      "type": "object",
+      "properties": {
+        "quality_bar": { "type": "string", "enum": ["high", "premium", "ultra_premium"], "default": "ultra_premium" },
+        "vertical_frame": { "type": "boolean", "default": true },
+        "avoid_contact_sheet_generation": { "type": "boolean", "default": true },
+        "single_image_per_shot": { "type": "boolean", "default": true },
+        "require_emotional_readability": { "type": "boolean", "default": true },
+        "require_prop_continuity": { "type": "boolean", "default": true }
+      },
+      "default": {}
+    },
+    "qa_controls": {
+      "type": "object",
+      "properties": {
+        "enable_visual_qc_checklist": { "type": "boolean", "default": true },
+        "enable_repair_prompts": { "type": "boolean", "default": true },
+        "max_variants_per_shot": { "type": "integer", "minimum": 1, "maximum": 4, "default": 2 }
+      },
+      "default": {}
+    },
+    "output_options": {
+      "type": "object",
+      "properties": {
+        "include_plain_text_render_plan": { "type": "boolean", "default": true },
+        "include_image_api_requests": { "type": "boolean", "default": true },
+        "include_downstream_video_input_manifest": { "type": "boolean", "default": true }
+      },
+      "default": {}
+    }
+  }
+}

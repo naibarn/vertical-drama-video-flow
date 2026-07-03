@@ -1,0 +1,266 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Video Motion Prompt Pack Skill Output",
+  "type": "object",
+  "required": [
+    "video_plan_summary",
+    "provider_feasibility",
+    "video_clip_requests",
+    "plain_text_video_plan",
+    "final_episode_assembly_manifest",
+    "repair_loop"
+  ],
+  "properties": {
+    "video_plan_summary": {
+      "type": "object",
+      "properties": {
+        "episode_title": {
+          "type": "string"
+        },
+        "duration_seconds": {
+          "type": "integer",
+          "const": 60
+        },
+        "clip_count": {
+          "type": "integer"
+        },
+        "aspect_ratio": {
+          "type": "string",
+          "default": "9:16"
+        },
+        "strategy": {
+          "type": "string"
+        }
+      }
+    },
+    "provider_feasibility": {
+      "type": "object",
+      "properties": {
+        "blocking_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recommended_provider_path": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "veo31_executable": {
+          "type": "boolean"
+        }
+      }
+    },
+    "video_clip_requests": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "clip_number",
+          "source_shot_numbers",
+          "duration_seconds",
+          "prompt",
+          "start_frame_reference",
+          "provider_request"
+        ],
+        "properties": {
+          "clip_number": {
+            "type": "integer"
+          },
+          "source_shot_numbers": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "duration_seconds": {
+            "type": "integer"
+          },
+          "start_frame_reference": {
+            "type": "object",
+            "properties": {
+              "asset_id": {
+                "type": "string"
+              },
+              "file_id": {
+                "type": "string"
+              },
+              "image_url": {
+                "type": "string"
+              },
+              "local_path": {
+                "type": "string"
+              },
+              "contains_human_face": {
+                "type": "boolean"
+              },
+              "openai_input_reference_allowed": {
+                "type": "boolean"
+              }
+            }
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "negative_motion_prompt": {
+            "type": "string"
+          },
+          "subtitle_or_dialogue": {
+            "type": "string"
+          },
+          "camera_motion": {
+            "type": "string"
+          },
+          "continuity_notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "provider_request": {
+            "type": "object",
+            "properties": {
+              "provider": {
+                "type": "string"
+              },
+              "external_image_to_video_request": {
+                "type": "object"
+              },
+              "execution_status": {
+                "type": "string",
+                "enum": [
+                  "ready",
+                  "blocked",
+                  "fallback_text_to_video",
+                  "manual_review_required",
+                  "external_provider_required"
+                ]
+              },
+              "veo31_request": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "mode": {
+                    "type": "string"
+                  },
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "first_frame": {
+                    "type": "object"
+                  },
+                  "last_frame": {
+                    "type": [
+                      "object",
+                      "null"
+                    ]
+                  },
+                  "reference_images": {
+                    "type": "array"
+                  },
+                  "duration_seconds": {
+                    "type": "integer"
+                  },
+                  "aspect_ratio": {
+                    "type": "string"
+                  },
+                  "resolution": {
+                    "type": "string"
+                  },
+                  "generate_audio": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          },
+          "end_frame_reference": {
+            "type": "object",
+            "properties": {
+              "asset_id": {
+                "type": "string"
+              },
+              "file_id": {
+                "type": "string"
+              },
+              "image_url": {
+                "type": "string"
+              },
+              "local_path": {
+                "type": "string"
+              },
+              "contains_human_face": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    },
+    "plain_text_video_plan": {
+      "type": "string"
+    },
+    "final_episode_assembly_manifest": {
+      "type": "object",
+      "properties": {
+        "handoff_type": {
+          "type": "string",
+          "const": "video_assembly_manifest"
+        },
+        "target_duration_seconds": {
+          "type": "integer",
+          "const": 60
+        },
+        "clips": {
+          "type": "array"
+        },
+        "ffmpeg_concat_plan": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "subtitle_plan": {
+          "type": "array"
+        },
+        "audio_bgm_plan": {
+          "type": "array"
+        },
+        "export_settings": {
+          "type": "object"
+        }
+      }
+    },
+    "repair_loop": {
+      "type": "object",
+      "properties": {
+        "clip_qc_checklist": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "common_video_repairs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "regenerate_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "locale": "th",
+  "workflow_level": "guided",
+  "story_source": {
+    "source_type": "episode_brief",
+    "source_text": "ตอนที่ 1: เลขาฝึกงานถูกใส่ร้ายว่าปลอมลายเซ็นผู้บริหารกลางออฟฟิศ แต่เธอมีซองตรวจสอบภายในและกำลังจะเปิดเผยว่าเธอมาจากบริษัทแม่",
+    "episode_number": 1,
+    "episode_title": "ลายเซ็นบนซองเอกสาร",
+    "must_preserve_story_beats": [
+      "ถูกกล่าวหากลางออฟฟิศ",
+      "เห็นซองตรวจสอบภายใน",
+      "เปิดตัวตนช่วงท้าย"
+    ]
+  },
+  "episode_duration_seconds": 60,
+  "grid_layout": "3x3",
+  "aspect_ratio": "9:16",
+  "character_assets": [
+    {
+      "character_id": "khaohom",
+      "name": "ข้าวหอม",
+      "role": "เลขาฝึกงาน",
+      "reference_images": [
+        { "ref_label": "khaohom_portrait", "ref_source": "attachment://khaohom-portrait.jpg", "view_type": "portrait" },
+        { "ref_label": "khaohom_full", "ref_source": "attachment://khaohom-full.jpg", "view_type": "full_body" }
+      ]
+    },
+    {
+      "character_id": "jenjira",
+      "name": "เจนจิรา",
+      "role": "หัวหน้าแผนก",
+      "reference_images": [
+        { "ref_label": "jenjira_portrait", "ref_source": "attachment://jenjira-portrait.jpg", "view_type": "portrait" }
+      ]
+    }
+  ],
+  "visual_style": {
+    "style_preset": "workplace_thriller",
+    "cinematic_quality_target": "premium",
+    "color_mood": "cool office with tense contrast"
+  },
+  "shot_planning": {
+    "narrative_goal": "balanced"
+  },
+  "output_options": {
+    "include_plain_text_storyboard": true,
+    "include_json_handoff": true,
+    "include_image_generation_prompts": true,
+    "include_3x3_contact_sheet_instruction": true,
+    "include_negative_prompts": true
+  }
+}

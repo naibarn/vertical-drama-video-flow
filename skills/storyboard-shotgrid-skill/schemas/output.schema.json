@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Storyboard Shotgrid Skill Output",
+  "type": "object",
+  "required": [
+    "storyboard_summary",
+    "canonical_style_bible",
+    "shot_grid_plan",
+    "shots",
+    "plain_text_storyboard",
+    "storyboard_handoff_json"
+  ],
+  "properties": {
+    "storyboard_summary": {
+      "type": "object",
+      "properties": {
+        "episode_title": { "type": "string" },
+        "episode_number": { "type": "integer" },
+        "duration_seconds": { "type": "integer" },
+        "core_emotion": { "type": "string" },
+        "visual_promise": { "type": "string" }
+      }
+    },
+    "canonical_style_bible": {
+      "type": "object",
+      "properties": {
+        "overall_style": { "type": "string" },
+        "lighting_language": { "type": "string" },
+        "camera_language": { "type": "string" },
+        "color_language": { "type": "string" },
+        "continuity_rules": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "shot_grid_plan": {
+      "type": "object",
+      "properties": {
+        "layout": { "type": "string", "const": "3x3" },
+        "aspect_ratio": { "type": "string", "const": "9:16" },
+        "contact_sheet_instruction": { "type": "string" },
+        "grid_reading_order": { "type": "string", "default": "left_to_right_top_to_bottom" }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": {
+        "type": "object",
+        "required": [
+          "shot_number",
+          "timecode",
+          "duration_seconds",
+          "narrative_purpose",
+          "characters",
+          "camera",
+          "visual_description",
+          "image_prompt",
+          "required_character_refs"
+        ],
+        "properties": {
+          "shot_number": { "type": "integer", "minimum": 1, "maximum": 9 },
+          "timecode": { "type": "string" },
+          "duration_seconds": { "type": "integer", "minimum": 4, "maximum": 10 },
+          "narrative_purpose": { "type": "string" },
+          "emotion": { "type": "string" },
+          "characters": { "type": "array", "items": { "type": "string" } },
+          "required_character_refs": { "type": "array", "items": { "type": "string" } },
+          "location": { "type": "string" },
+          "action": { "type": "string" },
+          "visual_description": { "type": "string" },
+          "camera": {
+            "type": "object",
+            "properties": {
+              "shot_type": { "type": "string" },
+              "angle": { "type": "string" },
+              "lens_feel": { "type": "string" },
+              "movement": { "type": "string" },
+              "composition": { "type": "string" }
+            }
+          },
+          "lighting": { "type": "string" },
+          "dialogue_excerpt": { "type": "string" },
+          "subtitle_text": { "type": "string" },
+          "continuity_notes": { "type": "array", "items": { "type": "string" } },
+          "image_prompt": { "type": "string" },
+          "negative_prompt": { "type": "string" },
+          "age_suitability": { "type": "string" }
+        }
+      }
+    },
+    "plain_text_storyboard": {
+      "type": "string",
+      "description": "Reader-friendly storyboard summary."
+    },
+    "storyboard_handoff_json": {
+      "type": "object",
+      "description": "Structured JSON for the downstream image or storyboard rendering skill.",
+      "properties": {
+        "schema_version": { "type": "string" },
+        "handoff_type": { "type": "string", "const": "storyboard_shot_prompts" },
+        "grid_layout": { "type": "string" },
+        "shots": { "type": "array" },
+        "character_attachment_manifest": { "type": "array" },
+        "rendering_notes": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

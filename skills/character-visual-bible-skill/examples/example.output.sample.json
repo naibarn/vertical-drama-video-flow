@@ -1,0 +1,47 @@
+{
+  "visual_bible_summary": {
+    "story_title": "ลายเซ็นบนซองเอกสาร",
+    "overall_style": "premium live-action office melodrama",
+    "consistency_strategy": "generate primary portrait, full body, expression sheet, and outfit sheet for each main character before storyboard work"
+  },
+  "characters": [
+    {
+      "character_id": "khaohom",
+      "name": "ข้าวหอม",
+      "role": "เลขาฝึกงาน / ผู้ตรวจสอบลับ",
+      "visual_identity_summary": "A poised young office trainee with understated intelligence and hidden authority, appearing approachable but quietly formidable.",
+      "identity_anchors": [
+        "calm observant eyes",
+        "professional clean hairstyle",
+        "smart modest office styling"
+      ],
+      "signature_wardrobe": "cream blouse with tailored officewear",
+      "hair_makeup_notes": "clean soft makeup, neat polished hairstyle",
+      "performance_energy": "calm, observant, restrained confidence",
+      "primary_portrait_prompt": "Create a premium realistic vertical 9:16 portrait of Khaohom, a young Thai office trainee heroine with calm intelligent eyes, understated confidence, polished professional styling, believable corporate setting, premium live-action drama look.",
+      "full_body_prompt": "Create a realistic full-body reference image of Khaohom in smart officewear...",
+      "expression_sheet_prompt": "Create a 3x3 square character expression sheet showing 9 expressions for Khaohom...",
+      "outfit_sheet_prompt": "Create a square outfit sheet for Khaohom showing her signature office styling and one optional variation...",
+      "turnaround_prompt": "",
+      "negative_prompt": "no cartoon look, no glam excess, no identity drift, no extra limbs",
+      "attachment_package": [
+        {
+          "asset_type": "portrait",
+          "purpose": "primary face reference",
+          "recommended_filename": "khaohom_portrait_main.png"
+        },
+        {
+          "asset_type": "full_body",
+          "purpose": "body and wardrobe reference",
+          "recommended_filename": "khaohom_full_body.png"
+        }
+      ]
+    }
+  ],
+  "plain_text_summary": "Generate one portrait, one full body, and one 3x3 expression sheet for each main character before starting the storyboard skill.",
+  "storyboard_attachment_manifest": {
+    "handoff_type": "character_reference_package",
+    "characters": [],
+    "usage_note": "Attach the portrait and full-body images for every relevant character in downstream storyboard shot generation."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "vertical-drama-end-to-end-video-flow",
+  "version": "1.1.0-veo31-first",
+  "created": "2026-07-03",
+  "components": [
+    "character-visual-bible-skill",
+    "storyboard-shotgrid-skill",
+    "shot-start-frame-render-skill",
+    "video-motion-prompt-pack-skill",
+    "orchestrator/agents_workflow.py"
+  ],
+  "default_flow": [
+    "Drama Script JSON",
+    "Character Visual Bible",
+    "Character reference images",
+    "Storyboard 3x3 9 shots",
+    "9 cinematic start frames",
+    "Video motion prompts",
+    "Provider render requests",
+    "Clip assembly manifest"
+  ],
+  "important_openai_video_note": "Human-face start frames are currently not executable as OpenAI Videos API input_reference under documented restrictions; use prompt-only fallback or external image-to-video provider.",
+  "video_provider_default": "veo_3_1",
+  "removed_active_video_providers": [
+    "openai_sora",
+    "openai_videos"
+  ],
+  "duration_profile_default": "veo31_first_last_bridge_60s"
+}

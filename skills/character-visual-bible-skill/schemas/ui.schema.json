@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "ui:languageSupport": ["th", "en"],
+  "ui:order": [
+    "locale",
+    "workflow_level",
+    "story_context",
+    "characters",
+    "deliverables",
+    "rendering_profile",
+    "continuity_controls",
+    "age_control",
+    "output_options"
+  ],
+  "sections": [
+    {
+      "key": "quick_start",
+      "title": { "th": "ตั้งต้นตัวละคร", "en": "Character Setup" },
+      "description": { "th": "ใส่ตัวละครจากบทละคร แล้วให้ระบบช่วยสร้าง prompt สำหรับสร้างภาพอ้างอิงตัวละคร", "en": "Provide the characters from your script and let the system create prompts for generating character reference images." },
+      "fields": ["locale", "workflow_level", "story_context", "characters"]
+    },
+    {
+      "key": "deliverables",
+      "title": { "th": "สิ่งที่ต้องการให้สร้าง", "en": "Requested Deliverables" },
+      "fields": ["deliverables"]
+    },
+    {
+      "key": "style",
+      "title": { "th": "สไตล์ภาพและความต่อเนื่อง", "en": "Visual Style & Continuity" },
+      "fields": ["rendering_profile", "continuity_controls"]
+    },
+    {
+      "key": "safety",
+      "title": { "th": "กลุ่มอายุผู้ชม", "en": "Audience Age Control" },
+      "fields": ["age_control"]
+    },
+    {
+      "key": "output",
+      "title": { "th": "รูปแบบผลลัพธ์", "en": "Output Format" },
+      "fields": ["output_options"]
+    }
+  ],
+  "field_help": {
+    "characters": {
+      "th": "ไม่จำเป็นต้องบรรยายละเอียดมาก ระบบจะช่วยตีความรูปลักษณ์จากบทบาท บุคลิก และบริบทเรื่อง",
+      "en": "You do not need extremely detailed descriptions. The system can infer appearance direction from role, personality, and story context."
+    },
+    "deliverables": {
+      "th": "ถ้าจะเอาไปสร้าง storyboard ต่อ แนะนำอย่างน้อย portrait + full body + expression sheet",
+      "en": "For downstream storyboard use, at minimum create a portrait, a full-body image, and an expression sheet."
+    }
+  }
+}

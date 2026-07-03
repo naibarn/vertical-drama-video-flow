@@ -1,0 +1,30 @@
+{
+  "name": "video_motion_prompt_pack_builder",
+  "display_name": "Veo 3.1 Video Motion Prompt Pack Builder",
+  "display_name_th": "สร้างชุด Prompt วิดีโอสำหรับ Veo 3.1",
+  "version": "1.1.0",
+  "description": "Builds per-clip Veo 3.1 video prompts and render request plans from 9 storyboard start frames for a 60-second vertical drama episode.",
+  "description_th": "สร้าง prompt วิดีโอรายคลิปสำหรับ Veo 3.1 จากภาพตั้งต้น 9 ภาพของละครแนวตั้ง 60 วินาที",
+  "entry_prompt": "prompts/system.prompt.md",
+  "input_schema": "schemas/input.schema.json",
+  "ui_schema": "schemas/ui.schema.json",
+  "output_schema": "schemas/output.schema.json",
+  "help_files": [
+    "help/help.th.md",
+    "help/help.en.md"
+  ],
+  "examples": [
+    "examples/example.input.th.json",
+    "examples/example.output.sample.json"
+  ],
+  "capabilities": {
+    "fixed_duration_60_seconds": true,
+    "shot_start_frame_references": true,
+    "provider_agnostic": true,
+    "openai_sora_safe_mode": true,
+    "assembly_manifest": true,
+    "json_handoff": true,
+    "veo31_first": true,
+    "openai_sora_primary": false
+  }
+}

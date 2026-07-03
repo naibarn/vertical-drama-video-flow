@@ -1,0 +1,680 @@
+{
+  "storyboard_summary": {
+    "episode_title": "ลายเซ็นบนซองเอกสาร",
+    "episode_number": 1,
+    "duration_seconds": 60,
+    "core_emotion": "กดดัน ลุ้น แล้วสะใจ",
+    "visual_promise": "premium office thriller with sharp emotional close-ups"
+  },
+  "canonical_style_bible": {
+    "overall_style": "polished vertical office melodrama",
+    "lighting_language": "cool practical office lighting with selective contrast",
+    "camera_language": "close emotional coverage with decisive inserts",
+    "color_language": "steel blue and neutral beige with pressure-building highlights",
+    "continuity_rules": [
+      "keep Khaohom's hairstyle and outfit consistent",
+      "retain the brown investigation envelope as a recurring prop"
+    ]
+  },
+  "shot_grid_plan": {
+    "layout": "3x3",
+    "aspect_ratio": "9:16",
+    "contact_sheet_instruction": "Generate a 3x3 contact sheet composed of 9 separate vertical storyboard frames in reading order, each frame fully cinematic and polished.",
+    "grid_reading_order": "left_to_right_top_to_bottom"
+  },
+  "shots": [
+    {
+      "shot_number": 1,
+      "timecode": "00:00-00:06",
+      "duration_seconds": 6,
+      "narrative_purpose": "hook",
+      "emotion": "ช็อก",
+      "characters": [
+        "ข้าวหอม",
+        "เจนจิรา"
+      ],
+      "required_character_refs": [
+        "khaohom_portrait",
+        "jenjira_portrait"
+      ],
+      "location": "open-plan corporate office",
+      "action": "Key dramatic action for shot 1",
+      "visual_description": "Premium cinematic vertical frame showing beat 1: hook in a tense corporate office.",
+      "camera": {
+        "shot_type": "close-up",
+        "angle": "eye level with subtle power shift",
+        "lens_feel": "50mm portrait feel",
+        "movement": "still frame prompt; implied slow push-in",
+        "composition": "vertical composition with emotional face priority and clean prop continuity"
+      },
+      "lighting": "cool corporate lighting with dramatic contrast",
+      "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+      "subtitle_text": "Subtitle hit 1",
+      "continuity_notes": [
+        "keep office geography consistent",
+        "preserve wardrobe and prop placement"
+      ],
+      "image_prompt": "Create cinematic vertical 9:16 storyboard shot 1 for a premium Thai office melodrama, hook, emotional close framing, realistic corporate office, polished lighting.",
+      "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+      "age_suitability": "teen-safe emotional workplace drama"
+    },
+    {
+      "shot_number": 2,
+      "timecode": "00:06-00:13",
+      "duration_seconds": 7,
+      "narrative_purpose": "public accusation",
+      "emotion": "กดดัน",
+      "characters": [
+        "ข้าวหอม",
+        "เจนจิรา"
+      ],
+      "required_character_refs": [
+        "khaohom_portrait",
+        "jenjira_portrait"
+      ],
+      "location": "open-plan corporate office",
+      "action": "Key dramatic action for shot 2",
+      "visual_description": "Premium cinematic vertical frame showing beat 2: public accusation in a tense corporate office.",
+      "camera": {
+        "shot_type": "medium shot",
+        "angle": "eye level with subtle power shift",
+        "lens_feel": "50mm portrait feel",
+        "movement": "still frame prompt; implied slow push-in",
+        "composition": "vertical composition with emotional face priority and clean prop continuity"
+      },
+      "lighting": "cool corporate lighting with dramatic contrast",
+      "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+      "subtitle_text": "Subtitle hit 2",
+      "continuity_notes": [
+        "keep office geography consistent",
+        "preserve wardrobe and prop placement"
+      ],
+      "image_prompt": "Create cinematic vertical 9:16 storyboard shot 2 for a premium Thai office melodrama, public accusation, emotional close framing, realistic corporate office, polished lighting.",
+      "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+      "age_suitability": "teen-safe emotional workplace drama"
+    },
+    {
+      "shot_number": 3,
+      "timecode": "00:13-00:20",
+      "duration_seconds": 7,
+      "narrative_purpose": "reaction",
+      "emotion": "อึดอัด",
+      "characters": [
+        "ข้าวหอม",
+        "เจนจิรา"
+      ],
+      "required_character_refs": [
+        "khaohom_portrait",
+        "jenjira_portrait"
+      ],
+      "location": "open-plan corporate office",
+      "action": "Key dramatic action for shot 3",
+      "visual_description": "Premium cinematic vertical frame showing beat 3: reaction in a tense corporate office.",
+      "camera": {
+        "shot_type": "close-up",
+        "angle": "eye level with subtle power shift",
+        "lens_feel": "50mm portrait feel",
+        "movement": "still frame prompt; implied slow push-in",
+        "composition": "vertical composition with emotional face priority and clean prop continuity"
+      },
+      "lighting": "cool corporate lighting with dramatic contrast",
+      "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+      "subtitle_text": "Subtitle hit 3",
+      "continuity_notes": [
+        "keep office geography consistent",
+        "preserve wardrobe and prop placement"
+      ],
+      "image_prompt": "Create cinematic vertical 9:16 storyboard shot 3 for a premium Thai office melodrama, reaction, emotional close framing, realistic corporate office, polished lighting.",
+      "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+      "age_suitability": "teen-safe emotional workplace drama"
+    },
+    {
+      "shot_number": 4,
+      "timecode": "00:20-00:26",
+      "duration_seconds": 6,
+      "narrative_purpose": "clue insert",
+      "emotion": "สงสัย",
+      "characters": [
+        "ข้าวหอม"
+      ],
+      "required_character_refs": [
+        "khaohom_portrait"
+      ],
+      "location": "open-plan corporate office",
+      "action": "Key dramatic action for shot 4",
+      "visual_description": "Premium cinematic vertical frame showing beat 4: clue insert in a tense corporate office.",
+      "camera": {
+        "shot_type": "medium shot",
+        "angle": "eye level with subtle power shift",
+        "lens_feel": "50mm portrait feel",
+        "movement": "still frame prompt; implied slow push-in",
+        "composition": "vertical composition with emotional face priority and clean prop continuity"
+      },
+      "lighting": "cool corporate lighting with dramatic contrast",
+      "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+      "subtitle_text": "Subtitle hit 4",
+      "continuity_notes": [
+        "keep office geography consistent",
+        "preserve wardrobe and prop placement"
+      ],
+      "image_prompt": "Create cinematic vertical 9:16 storyboard shot 4 for a premium Thai office melodrama, clue insert, emotional close framing, realistic corporate office, polished lighting.",
+      "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+      "age_suitability": "teen-safe emotional workplace drama"
+    },
+    {
+      "shot_number": 5,
+      "timecode": "00:26-00:34",
+      "duration_seconds": 8,
+      "narrative_purpose": "power shift",
+      "emotion": "ลุ้น",
+      "characters": [
+        "ข้าวหอม",
+        "เจนจิรา"
+      ],
+      "required_character_refs": [
+        "khaohom_portrait",
+        "jenjira_portrait"
+      ],
+      "location": "open-plan corporate office",
+      "action": "Key dramatic action for shot 5",
+      "visual_description": "Premium cinematic vertical frame showing beat 5: power shift in a tense corporate office.",
+      "camera": {
+        "shot_type": "medium shot",
+        "angle": "eye level with subtle power shift",
+        "lens_feel": "50mm portrait feel",
+        "movement": "still frame prompt; implied slow push-in",
+        "composition": "vertical composition with emotional face priority and clean prop continuity"
+      },
+      "lighting": "cool corporate lighting with dramatic contrast",
+      "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+      "subtitle_text": "Subtitle hit 5",
+      "continuity_notes": [
+        "keep office geography consistent",
+        "preserve wardrobe and prop placement"
+      ],
+      "image_prompt": "Create cinematic vertical 9:16 storyboard shot 5 for a premium Thai office melodrama, power shift, emotional close framing, realistic corporate office, polished lighting.",
+      "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+      "age_suitability": "teen-safe emotional workplace drama"
+    },
+    {
+      "shot_number": 6,
+      "timecode": "00:34-00:41",
+      "duration_seconds": 7,
+      "narrative_purpose": "document reveal",
+      "emotion": "สะใจ",
+      "characters": [
+        "ข้าวหอม",
+        "เจนจิรา"
+      ],
+      "required_character_refs": [
+        "khaohom_portrait",
+        "jenjira_portrait"
+      ],
+      "location": "open-plan corporate office",
+      "action": "Key dramatic action for shot 6",
+      "visual_description": "Premium cinematic vertical frame showing beat 6: document reveal in a tense corporate office.",
+      "camera": {
+        "shot_type": "close-up",
+        "angle": "eye level with subtle power shift",
+        "lens_feel": "50mm portrait feel",
+        "movement": "still frame prompt; implied slow push-in",
+        "composition": "vertical composition with emotional face priority and clean prop continuity"
+      },
+      "lighting": "cool corporate lighting with dramatic contrast",
+      "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+      "subtitle_text": "Subtitle hit 6",
+      "continuity_notes": [
+        "keep office geography consistent",
+        "preserve wardrobe and prop placement"
+      ],
+      "image_prompt": "Create cinematic vertical 9:16 storyboard shot 6 for a premium Thai office melodrama, document reveal, emotional close framing, realistic corporate office, polished lighting.",
+      "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+      "age_suitability": "teen-safe emotional workplace drama"
+    },
+    {
+      "shot_number": 7,
+      "timecode": "00:41-00:47",
+      "duration_seconds": 6,
+      "narrative_purpose": "identity hint",
+      "emotion": "อำนาจเปลี่ยน",
+      "characters": [
+        "ข้าวหอม",
+        "เจนจิรา"
+      ],
+      "required_character_refs": [
+        "khaohom_portrait",
+        "jenjira_portrait"
+      ],
+      "location": "open-plan corporate office",
+      "action": "Key dramatic action for shot 7",
+      "visual_description": "Premium cinematic vertical frame showing beat 7: identity hint in a tense corporate office.",
+      "camera": {
+        "shot_type": "medium shot",
+        "angle": "eye level with subtle power shift",
+        "lens_feel": "50mm portrait feel",
+        "movement": "still frame prompt; implied slow push-in",
+        "composition": "vertical composition with emotional face priority and clean prop continuity"
+      },
+      "lighting": "cool corporate lighting with dramatic contrast",
+      "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+      "subtitle_text": "Subtitle hit 7",
+      "continuity_notes": [
+        "keep office geography consistent",
+        "preserve wardrobe and prop placement"
+      ],
+      "image_prompt": "Create cinematic vertical 9:16 storyboard shot 7 for a premium Thai office melodrama, identity hint, emotional close framing, realistic corporate office, polished lighting.",
+      "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+      "age_suitability": "teen-safe emotional workplace drama"
+    },
+    {
+      "shot_number": 8,
+      "timecode": "00:47-00:54",
+      "duration_seconds": 7,
+      "narrative_purpose": "callback payoff",
+      "emotion": "สะใจ",
+      "characters": [
+        "ข้าวหอม",
+        "เจนจิรา"
+      ],
+      "required_character_refs": [
+        "khaohom_portrait",
+        "jenjira_portrait"
+      ],
+      "location": "open-plan corporate office",
+      "action": "Key dramatic action for shot 8",
+      "visual_description": "Premium cinematic vertical frame showing beat 8: callback payoff in a tense corporate office.",
+      "camera": {
+        "shot_type": "medium shot",
+        "angle": "eye level with subtle power shift",
+        "lens_feel": "50mm portrait feel",
+        "movement": "still frame prompt; implied slow push-in",
+        "composition": "vertical composition with emotional face priority and clean prop continuity"
+      },
+      "lighting": "cool corporate lighting with dramatic contrast",
+      "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+      "subtitle_text": "Subtitle hit 8",
+      "continuity_notes": [
+        "keep office geography consistent",
+        "preserve wardrobe and prop placement"
+      ],
+      "image_prompt": "Create cinematic vertical 9:16 storyboard shot 8 for a premium Thai office melodrama, callback payoff, emotional close framing, realistic corporate office, polished lighting.",
+      "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+      "age_suitability": "teen-safe emotional workplace drama"
+    },
+    {
+      "shot_number": 9,
+      "timecode": "00:54-00:60",
+      "duration_seconds": 6,
+      "narrative_purpose": "cliffhanger",
+      "emotion": "อยากดูต่อ",
+      "characters": [
+        "ข้าวหอม",
+        "เจนจิรา"
+      ],
+      "required_character_refs": [
+        "khaohom_portrait",
+        "jenjira_portrait"
+      ],
+      "location": "open-plan corporate office",
+      "action": "Key dramatic action for shot 9",
+      "visual_description": "Premium cinematic vertical frame showing beat 9: cliffhanger in a tense corporate office.",
+      "camera": {
+        "shot_type": "close-up",
+        "angle": "eye level with subtle power shift",
+        "lens_feel": "50mm portrait feel",
+        "movement": "still frame prompt; implied slow push-in",
+        "composition": "vertical composition with emotional face priority and clean prop continuity"
+      },
+      "lighting": "cool corporate lighting with dramatic contrast",
+      "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+      "subtitle_text": "Subtitle hit 9",
+      "continuity_notes": [
+        "keep office geography consistent",
+        "preserve wardrobe and prop placement"
+      ],
+      "image_prompt": "Create cinematic vertical 9:16 storyboard shot 9 for a premium Thai office melodrama, cliffhanger, emotional close framing, realistic corporate office, polished lighting.",
+      "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+      "age_suitability": "teen-safe emotional workplace drama"
+    }
+  ],
+  "plain_text_storyboard": "9 ช็อตเรียงจากการกล่าวหากลางออฟฟิศไปจนถึงการเปิดตัวตนของข้าวหอมและ cliffhanger สำหรับตอนต่อไป",
+  "storyboard_handoff_json": {
+    "schema_version": "1.0.0",
+    "handoff_type": "storyboard_shot_prompts",
+    "grid_layout": "3x3",
+    "shots": [
+      {
+        "shot_number": 1,
+        "timecode": "00:00-00:06",
+        "duration_seconds": 6,
+        "narrative_purpose": "hook",
+        "emotion": "ช็อก",
+        "characters": [
+          "ข้าวหอม",
+          "เจนจิรา"
+        ],
+        "required_character_refs": [
+          "khaohom_portrait",
+          "jenjira_portrait"
+        ],
+        "location": "open-plan corporate office",
+        "action": "Key dramatic action for shot 1",
+        "visual_description": "Premium cinematic vertical frame showing beat 1: hook in a tense corporate office.",
+        "camera": {
+          "shot_type": "close-up",
+          "angle": "eye level with subtle power shift",
+          "lens_feel": "50mm portrait feel",
+          "movement": "still frame prompt; implied slow push-in",
+          "composition": "vertical composition with emotional face priority and clean prop continuity"
+        },
+        "lighting": "cool corporate lighting with dramatic contrast",
+        "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+        "subtitle_text": "Subtitle hit 1",
+        "continuity_notes": [
+          "keep office geography consistent",
+          "preserve wardrobe and prop placement"
+        ],
+        "image_prompt": "Create cinematic vertical 9:16 storyboard shot 1 for a premium Thai office melodrama, hook, emotional close framing, realistic corporate office, polished lighting.",
+        "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+        "age_suitability": "teen-safe emotional workplace drama"
+      },
+      {
+        "shot_number": 2,
+        "timecode": "00:06-00:13",
+        "duration_seconds": 7,
+        "narrative_purpose": "public accusation",
+        "emotion": "กดดัน",
+        "characters": [
+          "ข้าวหอม",
+          "เจนจิรา"
+        ],
+        "required_character_refs": [
+          "khaohom_portrait",
+          "jenjira_portrait"
+        ],
+        "location": "open-plan corporate office",
+        "action": "Key dramatic action for shot 2",
+        "visual_description": "Premium cinematic vertical frame showing beat 2: public accusation in a tense corporate office.",
+        "camera": {
+          "shot_type": "medium shot",
+          "angle": "eye level with subtle power shift",
+          "lens_feel": "50mm portrait feel",
+          "movement": "still frame prompt; implied slow push-in",
+          "composition": "vertical composition with emotional face priority and clean prop continuity"
+        },
+        "lighting": "cool corporate lighting with dramatic contrast",
+        "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+        "subtitle_text": "Subtitle hit 2",
+        "continuity_notes": [
+          "keep office geography consistent",
+          "preserve wardrobe and prop placement"
+        ],
+        "image_prompt": "Create cinematic vertical 9:16 storyboard shot 2 for a premium Thai office melodrama, public accusation, emotional close framing, realistic corporate office, polished lighting.",
+        "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+        "age_suitability": "teen-safe emotional workplace drama"
+      },
+      {
+        "shot_number": 3,
+        "timecode": "00:13-00:20",
+        "duration_seconds": 7,
+        "narrative_purpose": "reaction",
+        "emotion": "อึดอัด",
+        "characters": [
+          "ข้าวหอม",
+          "เจนจิรา"
+        ],
+        "required_character_refs": [
+          "khaohom_portrait",
+          "jenjira_portrait"
+        ],
+        "location": "open-plan corporate office",
+        "action": "Key dramatic action for shot 3",
+        "visual_description": "Premium cinematic vertical frame showing beat 3: reaction in a tense corporate office.",
+        "camera": {
+          "shot_type": "close-up",
+          "angle": "eye level with subtle power shift",
+          "lens_feel": "50mm portrait feel",
+          "movement": "still frame prompt; implied slow push-in",
+          "composition": "vertical composition with emotional face priority and clean prop continuity"
+        },
+        "lighting": "cool corporate lighting with dramatic contrast",
+        "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+        "subtitle_text": "Subtitle hit 3",
+        "continuity_notes": [
+          "keep office geography consistent",
+          "preserve wardrobe and prop placement"
+        ],
+        "image_prompt": "Create cinematic vertical 9:16 storyboard shot 3 for a premium Thai office melodrama, reaction, emotional close framing, realistic corporate office, polished lighting.",
+        "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+        "age_suitability": "teen-safe emotional workplace drama"
+      },
+      {
+        "shot_number": 4,
+        "timecode": "00:20-00:26",
+        "duration_seconds": 6,
+        "narrative_purpose": "clue insert",
+        "emotion": "สงสัย",
+        "characters": [
+          "ข้าวหอม"
+        ],
+        "required_character_refs": [
+          "khaohom_portrait"
+        ],
+        "location": "open-plan corporate office",
+        "action": "Key dramatic action for shot 4",
+        "visual_description": "Premium cinematic vertical frame showing beat 4: clue insert in a tense corporate office.",
+        "camera": {
+          "shot_type": "medium shot",
+          "angle": "eye level with subtle power shift",
+          "lens_feel": "50mm portrait feel",
+          "movement": "still frame prompt; implied slow push-in",
+          "composition": "vertical composition with emotional face priority and clean prop continuity"
+        },
+        "lighting": "cool corporate lighting with dramatic contrast",
+        "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+        "subtitle_text": "Subtitle hit 4",
+        "continuity_notes": [
+          "keep office geography consistent",
+          "preserve wardrobe and prop placement"
+        ],
+        "image_prompt": "Create cinematic vertical 9:16 storyboard shot 4 for a premium Thai office melodrama, clue insert, emotional close framing, realistic corporate office, polished lighting.",
+        "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+        "age_suitability": "teen-safe emotional workplace drama"
+      },
+      {
+        "shot_number": 5,
+        "timecode": "00:26-00:34",
+        "duration_seconds": 8,
+        "narrative_purpose": "power shift",
+        "emotion": "ลุ้น",
+        "characters": [
+          "ข้าวหอม",
+          "เจนจิรา"
+        ],
+        "required_character_refs": [
+          "khaohom_portrait",
+          "jenjira_portrait"
+        ],
+        "location": "open-plan corporate office",
+        "action": "Key dramatic action for shot 5",
+        "visual_description": "Premium cinematic vertical frame showing beat 5: power shift in a tense corporate office.",
+        "camera": {
+          "shot_type": "medium shot",
+          "angle": "eye level with subtle power shift",
+          "lens_feel": "50mm portrait feel",
+          "movement": "still frame prompt; implied slow push-in",
+          "composition": "vertical composition with emotional face priority and clean prop continuity"
+        },
+        "lighting": "cool corporate lighting with dramatic contrast",
+        "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+        "subtitle_text": "Subtitle hit 5",
+        "continuity_notes": [
+          "keep office geography consistent",
+          "preserve wardrobe and prop placement"
+        ],
+        "image_prompt": "Create cinematic vertical 9:16 storyboard shot 5 for a premium Thai office melodrama, power shift, emotional close framing, realistic corporate office, polished lighting.",
+        "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+        "age_suitability": "teen-safe emotional workplace drama"
+      },
+      {
+        "shot_number": 6,
+        "timecode": "00:34-00:41",
+        "duration_seconds": 7,
+        "narrative_purpose": "document reveal",
+        "emotion": "สะใจ",
+        "characters": [
+          "ข้าวหอม",
+          "เจนจิรา"
+        ],
+        "required_character_refs": [
+          "khaohom_portrait",
+          "jenjira_portrait"
+        ],
+        "location": "open-plan corporate office",
+        "action": "Key dramatic action for shot 6",
+        "visual_description": "Premium cinematic vertical frame showing beat 6: document reveal in a tense corporate office.",
+        "camera": {
+          "shot_type": "close-up",
+          "angle": "eye level with subtle power shift",
+          "lens_feel": "50mm portrait feel",
+          "movement": "still frame prompt; implied slow push-in",
+          "composition": "vertical composition with emotional face priority and clean prop continuity"
+        },
+        "lighting": "cool corporate lighting with dramatic contrast",
+        "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+        "subtitle_text": "Subtitle hit 6",
+        "continuity_notes": [
+          "keep office geography consistent",
+          "preserve wardrobe and prop placement"
+        ],
+        "image_prompt": "Create cinematic vertical 9:16 storyboard shot 6 for a premium Thai office melodrama, document reveal, emotional close framing, realistic corporate office, polished lighting.",
+        "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+        "age_suitability": "teen-safe emotional workplace drama"
+      },
+      {
+        "shot_number": 7,
+        "timecode": "00:41-00:47",
+        "duration_seconds": 6,
+        "narrative_purpose": "identity hint",
+        "emotion": "อำนาจเปลี่ยน",
+        "characters": [
+          "ข้าวหอม",
+          "เจนจิรา"
+        ],
+        "required_character_refs": [
+          "khaohom_portrait",
+          "jenjira_portrait"
+        ],
+        "location": "open-plan corporate office",
+        "action": "Key dramatic action for shot 7",
+        "visual_description": "Premium cinematic vertical frame showing beat 7: identity hint in a tense corporate office.",
+        "camera": {
+          "shot_type": "medium shot",
+          "angle": "eye level with subtle power shift",
+          "lens_feel": "50mm portrait feel",
+          "movement": "still frame prompt; implied slow push-in",
+          "composition": "vertical composition with emotional face priority and clean prop continuity"
+        },
+        "lighting": "cool corporate lighting with dramatic contrast",
+        "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+        "subtitle_text": "Subtitle hit 7",
+        "continuity_notes": [
+          "keep office geography consistent",
+          "preserve wardrobe and prop placement"
+        ],
+        "image_prompt": "Create cinematic vertical 9:16 storyboard shot 7 for a premium Thai office melodrama, identity hint, emotional close framing, realistic corporate office, polished lighting.",
+        "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+        "age_suitability": "teen-safe emotional workplace drama"
+      },
+      {
+        "shot_number": 8,
+        "timecode": "00:47-00:54",
+        "duration_seconds": 7,
+        "narrative_purpose": "callback payoff",
+        "emotion": "สะใจ",
+        "characters": [
+          "ข้าวหอม",
+          "เจนจิรา"
+        ],
+        "required_character_refs": [
+          "khaohom_portrait",
+          "jenjira_portrait"
+        ],
+        "location": "open-plan corporate office",
+        "action": "Key dramatic action for shot 8",
+        "visual_description": "Premium cinematic vertical frame showing beat 8: callback payoff in a tense corporate office.",
+        "camera": {
+          "shot_type": "medium shot",
+          "angle": "eye level with subtle power shift",
+          "lens_feel": "50mm portrait feel",
+          "movement": "still frame prompt; implied slow push-in",
+          "composition": "vertical composition with emotional face priority and clean prop continuity"
+        },
+        "lighting": "cool corporate lighting with dramatic contrast",
+        "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+        "subtitle_text": "Subtitle hit 8",
+        "continuity_notes": [
+          "keep office geography consistent",
+          "preserve wardrobe and prop placement"
+        ],
+        "image_prompt": "Create cinematic vertical 9:16 storyboard shot 8 for a premium Thai office melodrama, callback payoff, emotional close framing, realistic corporate office, polished lighting.",
+        "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+        "age_suitability": "teen-safe emotional workplace drama"
+      },
+      {
+        "shot_number": 9,
+        "timecode": "00:54-00:60",
+        "duration_seconds": 6,
+        "narrative_purpose": "cliffhanger",
+        "emotion": "อยากดูต่อ",
+        "characters": [
+          "ข้าวหอม",
+          "เจนจิรา"
+        ],
+        "required_character_refs": [
+          "khaohom_portrait",
+          "jenjira_portrait"
+        ],
+        "location": "open-plan corporate office",
+        "action": "Key dramatic action for shot 9",
+        "visual_description": "Premium cinematic vertical frame showing beat 9: cliffhanger in a tense corporate office.",
+        "camera": {
+          "shot_type": "close-up",
+          "angle": "eye level with subtle power shift",
+          "lens_feel": "50mm portrait feel",
+          "movement": "still frame prompt; implied slow push-in",
+          "composition": "vertical composition with emotional face priority and clean prop continuity"
+        },
+        "lighting": "cool corporate lighting with dramatic contrast",
+        "dialogue_excerpt": "บทพูดสำคัญของช็อต",
+        "subtitle_text": "Subtitle hit 9",
+        "continuity_notes": [
+          "keep office geography consistent",
+          "preserve wardrobe and prop placement"
+        ],
+        "image_prompt": "Create cinematic vertical 9:16 storyboard shot 9 for a premium Thai office melodrama, cliffhanger, emotional close framing, realistic corporate office, polished lighting.",
+        "negative_prompt": "no identity drift, no extra characters, no flat lighting",
+        "age_suitability": "teen-safe emotional workplace drama"
+      }
+    ],
+    "character_attachment_manifest": [
+      {
+        "character_id": "khaohom",
+        "required_assets": [
+          "khaohom_portrait",
+          "khaohom_full"
+        ]
+      },
+      {
+        "character_id": "jenjira",
+        "required_assets": [
+          "jenjira_portrait"
+        ]
+      }
+    ],
+    "rendering_notes": [
+      "Each shot should be rendered independently as a vertical frame.",
+      "All character faces must be controlled by attached reference images."
+    ]
+  }
+}

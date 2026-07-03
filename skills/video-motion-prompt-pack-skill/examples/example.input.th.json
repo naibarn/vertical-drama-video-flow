@@ -1,0 +1,66 @@
+{
+  "locale": "th",
+  "workflow_level": "guided",
+  "episode_duration_seconds": 60,
+  "storyboard_handoff_json": {
+    "handoff_type": "storyboard_shot_prompts",
+    "grid_layout": "3x3",
+    "shots": [
+      {
+        "shot_number": 1,
+        "timecode": "00:00-00:08",
+        "narrative_purpose": "hook",
+        "characters": [
+          "khaohom",
+          "jenjira"
+        ],
+        "image_prompt": "public accusation in office"
+      },
+      {
+        "shot_number": 2,
+        "timecode": "00:08-00:16",
+        "narrative_purpose": "pressure",
+        "characters": [
+          "khaohom",
+          "jenjira"
+        ],
+        "image_prompt": "Khaohom absorbs the accusation"
+      }
+    ]
+  },
+  "start_frame_manifest": {
+    "handoff_type": "start_frame_manifest",
+    "episode_duration_seconds": 60,
+    "rendered_frame_slots": [
+      {
+        "shot_number": 1,
+        "asset_id": "shot_01_start_frame",
+        "local_path": "renders/shot_01.png",
+        "contains_human_face": true,
+        "approved": true
+      },
+      {
+        "shot_number": 2,
+        "asset_id": "shot_02_start_frame",
+        "local_path": "renders/shot_02.png",
+        "contains_human_face": true,
+        "approved": true
+      }
+    ]
+  },
+  "video_target": {
+    "provider": "veo_3_1",
+    "veo31_model": "veo-3.1",
+    "mode": "first_last_frame_to_video",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "clip_duration_strategy": "veo31_first_last_bridge_60s",
+    "use_start_frame_as_input_reference": true,
+    "use_first_last_frame_pairs": true
+  },
+  "veo31_policy": {
+    "prefer_first_last_frame": true,
+    "preserve_character_identity_over_motion": true
+  }
+}

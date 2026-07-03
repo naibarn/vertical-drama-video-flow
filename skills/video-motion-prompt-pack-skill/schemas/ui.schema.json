@@ -1,0 +1,82 @@
+{
+  "version": "1.0",
+  "ui:languageSupport": [
+    "th",
+    "en"
+  ],
+  "ui:order": [
+    "locale",
+    "workflow_level",
+    "episode_duration_seconds",
+    "storyboard_handoff_json",
+    "start_frame_manifest",
+    "video_target",
+    "veo31_policy",
+    "motion_style",
+    "assembly_options",
+    "output_options"
+  ],
+  "sections": [
+    {
+      "key": "handoff",
+      "title": {
+        "th": "รับภาพตั้งต้นและ Storyboard",
+        "en": "Start Frames & Storyboard"
+      },
+      "description": {
+        "th": "ใส่ภาพตั้งต้น 9 ภาพและ storyboard handoff เพื่อสร้าง prompt วิดีโอรายช็อต",
+        "en": "Provide the 9 approved start frames and storyboard handoff to build per-shot video prompts."
+      },
+      "fields": [
+        "storyboard_handoff_json",
+        "start_frame_manifest"
+      ]
+    },
+    {
+      "key": "video_provider",
+      "title": {
+        "th": "ระบบสร้างวิดีโอ Veo 3.1",
+        "en": "Veo 3.1 Video Provider"
+      },
+      "description": {
+        "th": "ตั้งค่า Veo 3.1 เป็น provider หลัก โดยใช้ภาพตั้งต้นแบบ first/last frame สำหรับสร้างคลิปวิดีโอ",
+        "en": "Configure Veo 3.1 as the primary provider, using start/end frames for video clip generation."
+      },
+      "fields": [
+        "video_target",
+        "veo31_policy"
+      ]
+    },
+    {
+      "key": "motion",
+      "title": {
+        "th": "สไตล์การเคลื่อนไหว",
+        "en": "Motion Style"
+      },
+      "fields": [
+        "motion_style"
+      ]
+    },
+    {
+      "key": "assembly",
+      "title": {
+        "th": "การรวมคลิป",
+        "en": "Assembly"
+      },
+      "fields": [
+        "assembly_options",
+        "output_options"
+      ]
+    }
+  ],
+  "field_help": {
+    "video_target.clip_duration_strategy": {
+      "th": "สำหรับ Veo 3.1 แนะนำใช้ first/last-frame bridge จากภาพ 1→2, 2→3 ... 8→9 แล้วตัดต่อรวมเป็น 60 วินาที",
+      "en": "For Veo 3.1, use first/last-frame bridge planning from frames 1→2 through 8→9 and assemble to 60 seconds."
+    },
+    "veo31_policy.prefer_first_last_frame": {
+      "th": "แนะนำเปิดไว้ เพื่อใช้ภาพ shot N เป็น first frame และ shot N+1 เป็น last frame ช่วยคุม continuity ระหว่างช็อต",
+      "en": "Recommended. Uses shot N as the first frame and shot N+1 as the last frame for stronger continuity."
+    }
+  }
+}

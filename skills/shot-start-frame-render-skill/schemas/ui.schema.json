@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "ui:languageSupport": ["th", "en"],
+  "ui:order": [
+    "locale",
+    "workflow_level",
+    "storyboard_handoff_json",
+    "character_reference_manifest",
+    "render_target",
+    "cinematic_controls",
+    "qa_controls",
+    "output_options"
+  ],
+  "sections": [
+    {
+      "key": "handoff",
+      "title": { "th": "รับข้อมูลจาก Storyboard", "en": "Storyboard Handoff" },
+      "description": {
+        "th": "ใส่ storyboard_handoff_json ที่ได้จาก skill ก่อนหน้า ระบบจะสร้างคำสั่งภาพตั้งต้น 9 ภาพให้",
+        "en": "Provide the storyboard_handoff_json from the previous skill. The system will prepare 9 start-frame image requests."
+      },
+      "fields": ["storyboard_handoff_json"]
+    },
+    {
+      "key": "character_refs",
+      "title": { "th": "ภาพตัวละครอ้างอิง", "en": "Character References" },
+      "description": {
+        "th": "ใส่ภาพ character reference ที่สร้างไว้แล้ว เพื่อลดความผิดพลาดของใบหน้าและชุด",
+        "en": "Provide generated character references to reduce face and wardrobe drift."
+      },
+      "fields": ["character_reference_manifest"]
+    },
+    {
+      "key": "render",
+      "title": { "th": "เป้าหมายการสร้างภาพ", "en": "Image Render Target" },
+      "fields": ["render_target", "cinematic_controls"]
+    },
+    {
+      "key": "qa",
+      "title": { "th": "ตรวจและซ่อมภาพ", "en": "Image QC & Repair" },
+      "fields": ["qa_controls"]
+    },
+    {
+      "key": "output",
+      "title": { "th": "ผลลัพธ์", "en": "Output" },
+      "fields": ["output_options"]
+    }
+  ],
+  "field_help": {
+    "render_target.reference_image_policy": {
+      "th": "ถ้าระบบสร้างภาพปลายทางรองรับ ให้ใช้ attach_character_refs เพื่อคุมใบหน้า ถ้าไม่รองรับให้ใช้ hybrid หรือ prompt_describe_only",
+      "en": "Use attach_character_refs when the target renderer supports reference images. Otherwise use hybrid or prompt_describe_only."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shot Start Frame Render Planner Output",
+  "type": "object",
+  "required": [
+    "render_plan_summary",
+    "start_frame_requests",
+    "plain_text_render_plan",
+    "downstream_video_input_manifest",
+    "quality_control"
+  ],
+  "properties": {
+    "render_plan_summary": {
+      "type": "object",
+      "properties": {
+        "episode_title": { "type": "string" },
+        "shot_count": { "type": "integer", "const": 9 },
+        "target_aspect_ratio": { "type": "string", "default": "9:16" },
+        "image_size": { "type": "string" },
+        "reference_strategy": { "type": "string" }
+      }
+    },
+    "start_frame_requests": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": {
+        "type": "object",
+        "required": [
+          "shot_number",
+          "prompt",
+          "negative_prompt",
+          "reference_assets",
+          "render_parameters",
+          "qc_checklist"
+        ],
+        "properties": {
+          "shot_number": { "type": "integer", "minimum": 1, "maximum": 9 },
+          "shot_title": { "type": "string" },
+          "timecode": { "type": "string" },
+          "prompt": { "type": "string" },
+          "negative_prompt": { "type": "string" },
+          "reference_assets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "character_id": { "type": "string" },
+                "asset_id": { "type": "string" },
+                "asset_type": { "type": "string" },
+                "file_id": { "type": "string" },
+                "image_url": { "type": "string" },
+                "local_path": { "type": "string" }
+              }
+            }
+          },
+          "render_parameters": {
+            "type": "object",
+            "properties": {
+              "provider_mode": { "type": "string" },
+              "model": { "type": "string" },
+              "size": { "type": "string" },
+              "quality": { "type": "string" },
+              "n": { "type": "integer", "default": 1 }
+            }
+          },
+          "continuity_notes": { "type": "array", "items": { "type": "string" } },
+          "qc_checklist": { "type": "array", "items": { "type": "string" } },
+          "repair_prompt_template": { "type": "string" },
+          "expected_output_asset_id": { "type": "string" }
+        }
+      }
+    },
+    "plain_text_render_plan": { "type": "string" },
+    "downstream_video_input_manifest": {
+      "type": "object",
+      "properties": {
+        "handoff_type": { "type": "string", "const": "start_frame_manifest" },
+        "episode_duration_seconds": { "type": "integer", "default": 60 },
+        "shots": { "type": "array" },
+        "rendered_frame_slots": { "type": "array" },
+        "notes_for_video_skill": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "quality_control": {
+      "type": "object",
+      "properties": {
+        "must_check_before_video": { "type": "array", "items": { "type": "string" } },
+        "common_failure_repairs": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

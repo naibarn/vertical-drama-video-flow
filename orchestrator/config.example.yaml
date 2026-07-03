@@ -1,0 +1,25 @@
+# End-to-end vertical drama video flow configuration
+model_for_planning: gpt-5.5
+dry_run: true
+
+paths:
+  drama_skill_dir: ../vertical-drama-script-builder-skill
+  character_skill_dir: ../skills/character-visual-bible-skill
+  storyboard_skill_dir: ../skills/storyboard-shotgrid-skill
+  start_frame_skill_dir: ../skills/shot-start-frame-render-skill
+  video_prompt_skill_dir: ../skills/video-motion-prompt-pack-skill
+
+rendering:
+  image_provider: openai_image_api
+  image_model: gpt-image-2
+  image_size: 1024x1536
+  image_quality: high
+
+video:
+  provider: veo_3_1
+  veo31_model: veo-3.1
+  mode: first_last_frame_to_video
+  aspect_ratio: "9:16"
+  resolution: "1080p"
+  generate_audio: true
+  duration_profile: veo31_first_last_bridge_60s

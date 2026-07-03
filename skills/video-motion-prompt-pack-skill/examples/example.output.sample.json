@@ -1,0 +1,101 @@
+{
+  "video_plan_summary": {
+    "episode_title": "ลายเซ็นบนซองเอกสาร",
+    "duration_seconds": 60,
+    "clip_count": 8,
+    "aspect_ratio": "9:16",
+    "strategy": "Veo 3.1 first/last-frame bridge from 9 storyboard frames"
+  },
+  "provider_feasibility": {
+    "veo31_executable": true,
+    "blocking_reasons": [],
+    "recommended_provider_path": "veo_3_1",
+    "notes": [
+      "Use storyboard frame N as first frame and frame N+1 as last frame."
+    ]
+  },
+  "video_clip_requests": [
+    {
+      "clip_number": 1,
+      "source_shot_numbers": [
+        1,
+        2
+      ],
+      "duration_seconds": 8,
+      "start_frame_reference": {
+        "asset_id": "shot_01_start_frame",
+        "local_path": "renders/shot_01.png",
+        "contains_human_face": true,
+        "openai_input_reference_allowed": false
+      },
+      "end_frame_reference": {
+        "asset_id": "shot_02_start_frame",
+        "local_path": "renders/shot_02.png",
+        "contains_human_face": true
+      },
+      "prompt": "Animate from the first frame to the last frame. Khaohom freezes as Jenjira presses the document onto the desk; subtle push-in, tense office atmosphere, realistic micro-expressions, no sudden camera jump, premium vertical Thai workplace drama.",
+      "negative_motion_prompt": "no face morphing, no identity drift, no chaotic camera, no extra characters",
+      "subtitle_or_dialogue": "เธอปลอมลายเซ็นผู้บริหารใช่ไหม?",
+      "camera_motion": "subtle push-in and reaction hold",
+      "continuity_notes": [
+        "document remains foreground",
+        "same office lighting"
+      ],
+      "provider_request": {
+        "provider": "veo_3_1",
+        "veo31_request": {
+          "model": "veo-3.1",
+          "mode": "first_last_frame_to_video",
+          "prompt": "Animate from provided first frame to provided last frame...",
+          "first_frame": {
+            "asset_id": "shot_01_start_frame",
+            "local_path": "renders/shot_01.png"
+          },
+          "last_frame": {
+            "asset_id": "shot_02_start_frame",
+            "local_path": "renders/shot_02.png"
+          },
+          "reference_images": [],
+          "duration_seconds": 8,
+          "aspect_ratio": "9:16",
+          "resolution": "1080p",
+          "generate_audio": true
+        },
+        "external_image_to_video_request": {},
+        "execution_status": "ready"
+      }
+    }
+  ],
+  "plain_text_video_plan": "คลิป 1 ใช้ภาพ 1 เป็น first frame และภาพ 2 เป็น last frame แล้วให้ Veo 3.1 animate bridge ระหว่างสองภาพ...",
+  "final_episode_assembly_manifest": {
+    "handoff_type": "video_assembly_manifest",
+    "target_duration_seconds": 60,
+    "clips": [],
+    "ffmpeg_concat_plan": [
+      "Use clips 1-7 full 8s and clip 8 first 4s."
+    ],
+    "subtitle_plan": [],
+    "audio_bgm_plan": [],
+    "export_settings": {
+      "size": "1080x1920",
+      "fps": 24,
+      "format": "mp4"
+    }
+  },
+  "repair_loop": {
+    "clip_qc_checklist": [
+      "identity stable",
+      "motion bridges first/last frame",
+      "no prop drift"
+    ],
+    "common_video_repairs": [
+      "reduce camera motion",
+      "restate face lock",
+      "shorten action"
+    ],
+    "regenerate_rules": [
+      "regenerate if face morphs",
+      "regenerate if clip ignores last frame"
+    ]
+  }
+}
